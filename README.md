@@ -1,3 +1,5 @@
+
+
 # Family Info FastAPI Service
 
 A simple FastAPI project that provides parent information for a given name. Designed for CI/CD demonstration and easy deployment with Docker.
@@ -36,7 +38,7 @@ A simple FastAPI project that provides parent information for a given name. Desi
    ```bash
    docker build -t family-api .
    ```
-2. Run the container:
+Run the container:
    ```bash
    docker run -p 8000:8000 family-api
    ```
